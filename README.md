@@ -240,7 +240,7 @@ Contributed to improving the mathematical reasoning capabilities of Large Langua
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=huda-ali&theme=react-dark&hide_border=true&bg_color=0D1117&color=9D4EDD&line=7B2CBF&point=ffffff" width="100%"/>
+<img src="https://raw.githubusercontent.com/huda-ali/huda-ali/output/activity-graph.svg" width="100%"/>
 
 </div>
 
